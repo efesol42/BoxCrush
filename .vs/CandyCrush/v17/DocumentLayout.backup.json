@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\efe\\Desktop\\CandyCrush\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|c:\\users\\efe\\desktop\\candycrush\\candycrush\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|C:\\Users\\efe\\Desktop\\CandyCrush\\candycrush\\butonlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EC187A-AEEA-4EF8-AC8D-C9D14A3317B7}|CandyCrush\\CandyCrush.csproj|solutionrelative:candycrush\\butonlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form2.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form2.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CandyCrush\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T02:13:29.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form4.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form4.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form4.cs",
+              "RelativeToolTip": "CandyCrush\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T03:38:15.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form2.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form2.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form2.cs",
+              "RelativeToolTip": "CandyCrush\\Form2.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T02:19:22.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Program.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Program.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Program.cs",
+              "RelativeToolTip": "CandyCrush\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T02:13:52.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form1.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form1.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form1.cs",
+              "RelativeToolTip": "CandyCrush\\Form1.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAlwEQBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-26T12:51:04.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form1.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form1.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CandyCrush\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-26T12:41:40.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form4.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form4.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form4.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form4.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CandyCrush\\Form4.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T03:33:08.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form3.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form3.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form3.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CandyCrush\\Form3.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T04:04:37.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form3.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\Form3.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\Form3.cs",
+              "RelativeToolTip": "CandyCrush\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T04:04:50.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "butonlar.cs",
+              "DocumentMoniker": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\butonlar.cs",
+              "RelativeDocumentMoniker": "CandyCrush\\butonlar.cs",
+              "ToolTip": "C:\\Users\\efe\\Desktop\\CandyCrush\\CandyCrush\\butonlar.cs",
+              "RelativeToolTip": "CandyCrush\\butonlar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-26T12:42:58.456Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
